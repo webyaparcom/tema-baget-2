@@ -102,10 +102,10 @@
         "ru": "Заказ"
       },
       "description": {
-        "tr": "Adisyonlu WhatsApp siparişi (demo).",
-        "en": "WhatsApp ordering with a slip (demo).",
+        "tr": "Adisyonlu WhatsApp siparişi.",
+        "en": "WhatsApp ordering with a slip.",
         "ar": "طلب عبر واتساب بقسيمة (تجريبي).",
-        "de": "WhatsApp-Bestellung mit Bon (Demo).",
+        "de": "WhatsApp-Bestellung mit Bon.",
         "ru": "Заказ через WhatsApp со счётом (демо)."
       },
       "path": "teklif-al",

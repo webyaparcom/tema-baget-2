@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "На доске с шести утра"
         },
         "metin": {
-          "tr": "Taş fırından çıkan baget, sabah tabağı ve öğle menüsü. Fiyatlar tahtada; sipariş WhatsApp’ta, gel-al tezgâhta. Fiyatlar ve içerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Taş fırından çıkan baget, sabah tabağı ve öğle menüsü. Fiyatlar tahtada; sipariş WhatsApp’ta, gel-al tezgâhta.",
           "en": "Baguettes from the stone oven, breakfast plates and lunch menus. Prices are on the board; order on WhatsApp and pick up at the counter. Prices and content are fictional; images are representative.",
           "ar": "باغيت من الفرن الحجري وأطباق فطور وقوائم غداء. الأسعار على اللوح؛ اطلب عبر واتساب واستلم من الركن. الأسعار والمحتوى افتراضية، والصور تمثيلية.",
           "de": "Baguette aus dem Steinofen, Morgenteller und Mittagsmenü. Die Preise stehen auf der Tafel; Bestellung per WhatsApp, Abholung am Tresen. Preise und Inhalte sind fiktiv; die Bilder sind symbolisch.",
@@ -2421,7 +2421,7 @@
           "ru": "Позвоните, напишите или заходите"
         },
         "description": {
-          "tr": "Fiyatlar ve içerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Prices and content are fictional; images are representative.",
           "ar": "الأسعار والمحتوى افتراضية، والصور تمثيلية.",
           "de": "Preise und Inhalte sind fiktiv; Bilder sind exemplarisch.",
@@ -2429,7 +2429,7 @@
         },
         "panelTitle": "Somunhane",
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2662,7 +2662,7 @@
           "ru": "Когда вам следует приехать?"
         },
         "description": {
-          "tr": "Fiyatlar ve içerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Prices and content are fictional; images are representative.",
           "ar": "الأسعار والمحتوى افتراضية، والصور تمثيلية.",
           "de": "Preise und Inhalte sind fiktiv; Bilder sind exemplarisch.",
@@ -2676,7 +2676,7 @@
           "ru": "Каменная печь"
         },
         "spot2": {
-          "tr": "Fiyatlar ve içerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Prices and content are fictional; images are representative.",
           "ar": "الأسعار والمحتوى افتراضية، والصور تمثيلية.",
           "de": "Preise und Inhalte sind fiktiv; Bilder sind exemplarisch.",
@@ -2691,7 +2691,7 @@
           "ru": "Закваска"
         },
         "spot3": {
-          "tr": "Fiyatlar ve içerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Prices and content are fictional; images are representative.",
           "ar": "الأسعار والمحتوى افتراضية، والصور تمثيلية.",
           "de": "Preise und Inhalte sind fiktiv; Bilder sind exemplarisch.",
@@ -3196,7 +3196,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Somunhane: taş fırın baget ve sabah tabağı sunan kurgusal demo fırın. Fiyatlar ve içerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Somunhane: taş fırın baget ve sabah tabağı sunan.",
           "en": "Somunhane: a fictional demo bakery serving stone-oven baguettes and breakfast plates. Prices and content are fictional; images are representative.",
           "ar": "سومون خانه: مخبز تجريبي افتراضي يقدّم باغيت الفرن الحجري وأطباق الفطور. الأسعار والمحتوى افتراضية، والصور تمثيلية.",
           "de": "Somunhane: fiktive Demo-Bäckerei mit Steinofen-Baguettes und Frühstücksplatten. Preise und Inhalte sind fiktiv; Bilder sind repräsentativ.",
@@ -3238,7 +3238,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Somunhane: taş fırın baget ve sabah tabağı sunan kurgusal demo fırın.",
+          "tr": "Somunhane: taş fırın baget ve sabah tabağı sunan.",
           "en": "Somunhane: a fictional demo bakery serving stone-oven baguettes and breakfast plates.",
           "ar": "سومون خانه: مخبز تجريبي افتراضي يقدّم باغيت الفرن الحجري وأطباق الفطور.",
           "de": "Somunhane: eine fiktive Demo-Bäckerei mit Steinofen-Baguettes und Frühstücksplatten.",
@@ -3295,7 +3295,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3433,7 +3433,7 @@
           "ru": "Тарелки, меню, коробки"
         },
         "metin": {
-          "tr": "Her satır bir sipariş: içindekiler çiplerde, fiyat sonda. Fiyatlar ve içerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Her satır bir sipariş: içindekiler çiplerde, fiyat sonda.",
           "en": "Each row is one order: contents in the chips, price at the end. Prices and content are fictional; images are representative.",
           "ar": "كل سطر طلب واحد: المكوّنات في الشارات والسعر في النهاية. الأسعار والمحتوى افتراضية، والصور تمثيلية.",
           "de": "Jede Zeile ist eine Bestellung: Inhaltsstoffe in den Chips, Preis am Ende. Preise und Inhalte sind fiktiv; Bilder sind repräsentativ.",
